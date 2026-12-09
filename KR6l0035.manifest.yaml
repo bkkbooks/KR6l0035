@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6l0035/v1
 canonical_location: https://kanripo.org/bkk/KR6l0035/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 俱舍論疏
   identifiers:
-    alt_id:
-    - T41n1822
+    krp: KR6l0035
+    cbeta: T41n1822
+    cbeta_old_id: T41n1822
+    authorityid: CA0001898
+    json_key: T1822
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T41/T41n1822.xml
@@ -15,576 +18,272 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 甲
-  label: 甲
-  source_xml_id: wit1
-- short: 乙
-  label: 乙
-  source_xml_id: wit2
-- short: 原
-  label: 原
-  source_xml_id: wit3
-- short: 大
-  label: 大
-  source_xml_id: wit.orig
-- short: T
+- {short: 甲, label: 甲, source_xml_id: wit1}
+- {short: 乙, label: 乙, source_xml_id: wit2}
+- {short: 原, label: 原, source_xml_id: wit3}
+- {short: 大, label: 大, source_xml_id: wit.orig}
 assets:
   parts:
   - {seq: 0, filename: KR6l0035_000.yaml, hash: 'sha256:7eefa6084b2ffc3de9e9704574e9d004e452b4ed28c3080a6229fac531970e99'}
-  - {seq: 2, filename: KR6l0035_002.yaml, hash: 'sha256:cb0616e75fecea1d57379eeb56adb1669e295c2cdfa82397faed9d8878cf7e57'}
-  - {seq: 3, filename: KR6l0035_003.yaml, hash: 'sha256:da4f64baab96be644dae907a55bfdc4e98a4dc4dc0444fd6ebe1a1cc0c5a1d29'}
-  - {seq: 2, filename: KR6l0035_002.yaml, hash: 'sha256:cb0616e75fecea1d57379eeb56adb1669e295c2cdfa82397faed9d8878cf7e57'}
-  - {seq: 3, filename: KR6l0035_003.yaml, hash: 'sha256:da4f64baab96be644dae907a55bfdc4e98a4dc4dc0444fd6ebe1a1cc0c5a1d29'}
-  - {seq: 4, filename: KR6l0035_004.yaml, hash: 'sha256:eb39392b9bb57c97b6cef5d2d9f675155b85e2c47b95be30c5b861d50c4243d6'}
-  - {seq: 5, filename: KR6l0035_005.yaml, hash: 'sha256:f24f0af91b563b8ca876d65edbea4b01a50dc2febc2a7f8dba15ff6a053fe334'}
-  - {seq: 6, filename: KR6l0035_006.yaml, hash: 'sha256:dc024d9de61052024a2e743e32d1a030f5db038666d88cd50ed4e42b94f89c15'}
-  - {seq: 7, filename: KR6l0035_007.yaml, hash: 'sha256:35ca45d1d1aa03e1968488b4c8d57fa404bb15d9ba3714adc421fee0929841de'}
-  - {seq: 8, filename: KR6l0035_008.yaml, hash: 'sha256:0f6a0a3f92370d9c36b5e1ec6c3cb34827d044ea39bcd7f59120e101eefae190'}
-  - {seq: 9, filename: KR6l0035_009.yaml, hash: 'sha256:52bd403fde4a16f3a9b4f60383631fa406e7c72165a2166c07b914f1752794b9'}
-  - {seq: 10, filename: KR6l0035_010.yaml, hash: 'sha256:f605c82f2bed43d65aa3dc245f2f5b60af94b948ef1e150e5057be2807e708ff'}
-  - {seq: 11, filename: KR6l0035_011.yaml, hash: 'sha256:444cc6195e20c6ddf7061df0bcc631adb54fb2bd28b548689b23a890747aa41d'}
-  - {seq: 12, filename: KR6l0035_012.yaml, hash: 'sha256:c740257cd7c24ac6e40c3dfacda1024f8a00133b5ccba5fca6b836eb16aa29ec'}
-  - {seq: 13, filename: KR6l0035_013.yaml, hash: 'sha256:173f12027dce2fb109d9a575c8ab520c92136a8dd3521d3d4e11cca903a03b88'}
-  - {seq: 14, filename: KR6l0035_014.yaml, hash: 'sha256:11389b46738075d57300a6d438a109086b37c9011f7ecc2ff0e7ce73ce41181f'}
-  - {seq: 15, filename: KR6l0035_015.yaml, hash: 'sha256:723b4a1e9c43092c1fc91fa0614eabd1de59aa5422f8a7a3c8def347e5a5ccf7'}
-  - {seq: 16, filename: KR6l0035_016.yaml, hash: 'sha256:60b881e4748db870acfabbec9282eaa473b74b7c1644b8c5024cec0a578669d7'}
-  - {seq: 17, filename: KR6l0035_017.yaml, hash: 'sha256:10ad337186abc318c7f6929fdad008e8e1987196168ef383018ad80f3aa7cbdc'}
-  - {seq: 18, filename: KR6l0035_018.yaml, hash: 'sha256:6a33ab065969628070802ff4988c69850d8a3af2a763774c6030d97a50524dc6'}
-  - {seq: 19, filename: KR6l0035_019.yaml, hash: 'sha256:342799133c831ef6a41f557db60fcb33efd2e01b7e683194094f7ad62dca0cea'}
-  - {seq: 20, filename: KR6l0035_020.yaml, hash: 'sha256:276c925bb7c9fab9deb141dd36c844d21678102d2817f23e825f17303ab3ddcf'}
-  - {seq: 21, filename: KR6l0035_021.yaml, hash: 'sha256:27ffc17263cc8229a127198257eb89f781583689b8f2505366fa5968888e44bc'}
-  - {seq: 22, filename: KR6l0035_022.yaml, hash: 'sha256:7294641cacebc70f303001bbddab4a46ff231115b144c07f7a6a5a218f483392'}
-  - {seq: 23, filename: KR6l0035_023.yaml, hash: 'sha256:1b39ef3a04c0c144eda19532958d717f953f11b29ed28c5dea766c13fd5790af'}
-  - {seq: 24, filename: KR6l0035_024.yaml, hash: 'sha256:b120dc21566d89e28e4bcfede8d6539c8ec68004bcff2021246ceda724ff3096'}
-  - {seq: 25, filename: KR6l0035_025.yaml, hash: 'sha256:8e8f7edc615efad5a9f17bee282db51d78136fbf5a8438d28086037eadb08448'}
-  - {seq: 26, filename: KR6l0035_026.yaml, hash: 'sha256:0b347d54ebbe108a94e2eeb6376e51bd61f999b766655e6a83d8fb828ef769b8'}
-  - {seq: 27, filename: KR6l0035_027.yaml, hash: 'sha256:e1bed1527c55d0b506691ecdcbb3e1d7120a3c7a874e337bc88ea1c69331835e'}
-  - {seq: 28, filename: KR6l0035_028.yaml, hash: 'sha256:6f6f40b0d9c4f18af36b2ba64e7443ef609d14293cf95a55191361c5a8c70784'}
-  - {seq: 29, filename: KR6l0035_029.yaml, hash: 'sha256:f7b24284e33c87e2ad687262b72e3160cd3d4310b606e7faef03ec4abd92d097'}
-  - {seq: 30, filename: KR6l0035_030.yaml, hash: 'sha256:767398c7ec07b1b9350fc012c84665e287de3903502713d2870728565f1525bc'}
+  - {seq: 2, filename: KR6l0035_002.yaml, hash: 'sha256:1fc017c202110f9f0d2e886407546dc1f98eb54510f06a4dab2e8bb871119b6d'}
+  - {seq: 3, filename: KR6l0035_003.yaml, hash: 'sha256:5fd3e2c5d3ad9bbe962f4f7bb526a93d51c79e362e651b40f3fad899e4513067'}
+  - {seq: 4, filename: KR6l0035_004.yaml, hash: 'sha256:3c7e6f5523a6baa0404a9b954d965a3773355bb71f54cc424d63f74450bf7f99'}
+  - {seq: 5, filename: KR6l0035_005.yaml, hash: 'sha256:4a9a724a0cddd3a6388968ac75ae5c292da9e13bf0e43d96fc2a6615ebed3523'}
+  - {seq: 6, filename: KR6l0035_006.yaml, hash: 'sha256:6d63e08dde13e50f2d6bc1581a3115c03d9a75b216d4569f1b7ac88e3e7995ac'}
+  - {seq: 7, filename: KR6l0035_007.yaml, hash: 'sha256:6c95756edf9d708fa99be72941c5f92cd467f63dc84cabd0d69d701711c694d6'}
+  - {seq: 8, filename: KR6l0035_008.yaml, hash: 'sha256:f48391e43ae94ea97a50119aed0dcbc64daa48072ef32091475d25a1176e1488'}
+  - {seq: 9, filename: KR6l0035_009.yaml, hash: 'sha256:9a50c39d651179e67392b910e71bb211c56d0dcfecd93139a9a4b94adccde92b'}
+  - {seq: 10, filename: KR6l0035_010.yaml, hash: 'sha256:b4dca30f35602e9e4edf2ad2d39761e1f98a43cddf7657c53b329bb221bae972'}
+  - {seq: 11, filename: KR6l0035_011.yaml, hash: 'sha256:61ce7cab2c2286bb12219656b67d5f6d3aa87689c0fd49f3cfaac34d1a137fae'}
+  - {seq: 12, filename: KR6l0035_012.yaml, hash: 'sha256:bf2fd704de2cb3ba28dc8cf06496d679892b2fb9e29ec2b0acdbb907111a3437'}
+  - {seq: 13, filename: KR6l0035_013.yaml, hash: 'sha256:bfe11440627b64908b4840ef0cbab778439ec060411f3c94d13877581c035632'}
+  - {seq: 14, filename: KR6l0035_014.yaml, hash: 'sha256:09fd41f16149541c7c0c73dd16a4c77bf8b9cda378aeb3e98216f1c07099383f'}
+  - {seq: 15, filename: KR6l0035_015.yaml, hash: 'sha256:9659bee92696751a5ad1d5b1034ecd4ced9c2ca7d13f91bfd965aaeb2cc703f5'}
+  - {seq: 16, filename: KR6l0035_016.yaml, hash: 'sha256:3486ddc4150815db8bf4294351cc9f5cb171ff89a9720e6a1b5dfdbe7ceb8e85'}
+  - {seq: 17, filename: KR6l0035_017.yaml, hash: 'sha256:a025ece5a80e1a8473fa52ff1f186d1ddfa72f2007e80c84ed4c01de8db61d25'}
+  - {seq: 18, filename: KR6l0035_018.yaml, hash: 'sha256:08cb675c78de693219d1b83e5b8b3d68300bcead24c6ac7b0c841ca247061484'}
+  - {seq: 19, filename: KR6l0035_019.yaml, hash: 'sha256:22e1876bb7c2910017b73f4201250b14bb0af912abace51a516bf3632d5139f1'}
+  - {seq: 20, filename: KR6l0035_020.yaml, hash: 'sha256:f12b7c104fde2e4b19360fa0834dee1f3f22baefbc36384e824ae7d29194091a'}
+  - {seq: 21, filename: KR6l0035_021.yaml, hash: 'sha256:b85f6cae1b0d794615b3992cc08441258c7b8caf7bfe329e6efae23ecdeb4260'}
+  - {seq: 22, filename: KR6l0035_022.yaml, hash: 'sha256:d83e184e50c351679d1a698cbbc02041679ef4351e2175ead14d887167935855'}
+  - {seq: 23, filename: KR6l0035_023.yaml, hash: 'sha256:2235790af3835b221f285d1b70decb3df2d5dd64a70dbf85f0bf329bf0cbc335'}
+  - {seq: 24, filename: KR6l0035_024.yaml, hash: 'sha256:90beca0a9eac76c7ac4185b186dadbdc0617b80a0e0b1be99a8a6663cf63b20e'}
+  - {seq: 25, filename: KR6l0035_025.yaml, hash: 'sha256:e63a451b28008042d643cf5a3b46cfef0a2423b1bb3bf7b57aa909b87ecad000'}
+  - {seq: 26, filename: KR6l0035_026.yaml, hash: 'sha256:0084b73da54d17d002faad0e9188b0954bfd57b728c463fb5d4dc75854c11582'}
+  - {seq: 27, filename: KR6l0035_027.yaml, hash: 'sha256:477093b56ad0288705fb18a75bec5d88e3e59498a3d1180eab009e1436033e36'}
+  - {seq: 28, filename: KR6l0035_028.yaml, hash: 'sha256:cb32eda16137b2f5b4a3c2c8dfd9b7a525b499fa003477a9ece4249ce9604bcc'}
+  - {seq: 29, filename: KR6l0035_029.yaml, hash: 'sha256:52b026bd29f6cd1e51ca4d058cda8c524ba90700a314aa0d40a9aa4a1c27247d'}
+  - {seq: 30, filename: KR6l0035_030.yaml, hash: 'sha256:6c2ed468dfe67edc0e4384ab8a8d1fd7ba66202ae75890b3c6f42caa60c6b663'}
+  - {seq: 31, filename: KR6l0035_031.yaml, hash: 'sha256:3fbc6a1e2e05ade9c1ce2952dd002d6f824641a094ae79845a9cf593d36b8364'}
+  - {seq: 32, filename: KR6l0035_032.yaml, hash: 'sha256:0cc4a50ecafdfed5952ec4ef4f23b36b4fcff148c927534828f40ff775ab31e3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6l0035_000.markers.yaml, hash: 'sha256:47820fb93aa5c8bd3ca9e00c235fd49bf399ef93483d9787dbdff82e7ffd532c'}
-  - {seq: 2, role: markers, filename: assets/KR6l0035_002.markers.yaml, hash: 'sha256:2d9a733406d823f66b439b08b2bdf882fcc7de8a4a2f678d027a0193cfdb7eda'}
-  - {seq: 3, role: markers, filename: assets/KR6l0035_003.markers.yaml, hash: 'sha256:b4a5c6c28d9efe583650b36b501f4fd3a0116135234038b8e24ff83fe6786d9c'}
-  - {seq: 4, role: markers, filename: assets/KR6l0035_004.markers.yaml, hash: 'sha256:d4206e43ac1490fb4777b9f32fa8dd5adf06af97bec9837e6d649c1bf293560b'}
-  - {seq: 5, role: markers, filename: assets/KR6l0035_005.markers.yaml, hash: 'sha256:015440a61a473d92fa22b92614154399d46efe23b8302bb26689a6915eb8651d'}
-  - {seq: 6, role: markers, filename: assets/KR6l0035_006.markers.yaml, hash: 'sha256:91e0f5a7f8f211883a0f069a00c57f2293ea5ab0e67e866d1db6390455c4a51d'}
-  - {seq: 7, role: markers, filename: assets/KR6l0035_007.markers.yaml, hash: 'sha256:56d02e62d157e4f30746feb859a151800f253ba9700254dae7cbde866695abab'}
-  - {seq: 8, role: markers, filename: assets/KR6l0035_008.markers.yaml, hash: 'sha256:93b68a1907f98e577589115c32d92fe8dcf17d5e2a50b9a085c00d26adebac96'}
-  - {seq: 9, role: markers, filename: assets/KR6l0035_009.markers.yaml, hash: 'sha256:c8ced12bed950c055b055c91701403be182d7210893ff57b41322ac0ffd6fb4b'}
-  - {seq: 10, role: markers, filename: assets/KR6l0035_010.markers.yaml, hash: 'sha256:1dc0d98167a2c75f65dc6e3e7b9f4e3d817871a6b80d85df2524e3dfc39d145a'}
-  - {seq: 11, role: markers, filename: assets/KR6l0035_011.markers.yaml, hash: 'sha256:1bb6250fe2835c6d5bbe3ba5f854f58a4ad67c30ce3be41cb8682bedbf242c70'}
-  - {seq: 12, role: markers, filename: assets/KR6l0035_012.markers.yaml, hash: 'sha256:ac923a996008553329897a7ce1321ece1ff35dc4774d89708e9d201504e67ac3'}
-  - {seq: 13, role: markers, filename: assets/KR6l0035_013.markers.yaml, hash: 'sha256:ece90be2eac7667f119747c5eacd58a98ca2085a001ffd152431639026fac166'}
-  - {seq: 14, role: markers, filename: assets/KR6l0035_014.markers.yaml, hash: 'sha256:41f1a9ca95cfb44fcba5c835d8ef91d60d68354c4ea8a98193c7d4b97eba5cd6'}
-  - {seq: 15, role: markers, filename: assets/KR6l0035_015.markers.yaml, hash: 'sha256:090f2e81035119b47861b7bd2d51d5887d7cb66e2e1ddb6555a384e8773ef3c5'}
-  - {seq: 16, role: markers, filename: assets/KR6l0035_016.markers.yaml, hash: 'sha256:16dfc86b8443ff5c648b5bbd83eec78ba1e569c00fcb8a45480a0f722f694952'}
-  - {seq: 17, role: markers, filename: assets/KR6l0035_017.markers.yaml, hash: 'sha256:c51ce0be4c7b4ca0ca3f60abeb03b3f21a5658adfee81d2984d2dac09b4325d9'}
-  - {seq: 18, role: markers, filename: assets/KR6l0035_018.markers.yaml, hash: 'sha256:c4f78750c65514605be8fea143cdbc72f4419627abddc201df32daf91bbb5bc0'}
-  - {seq: 19, role: markers, filename: assets/KR6l0035_019.markers.yaml, hash: 'sha256:184c5c3b2c161d37ccd43340c66a8d323d37bc7fcd609e3804a0b023306262fd'}
-  - {seq: 20, role: markers, filename: assets/KR6l0035_020.markers.yaml, hash: 'sha256:e3e685d076f64ca6c8633b9049227a502397247dab3beb52a0210b946213011b'}
-  - {seq: 21, role: markers, filename: assets/KR6l0035_021.markers.yaml, hash: 'sha256:bb14f649fc7ec3c502a1c38f520297aba479029e44add5532af89d91dd157093'}
-  - {seq: 22, role: markers, filename: assets/KR6l0035_022.markers.yaml, hash: 'sha256:ecaf5e8c3c3da84e4bc18a8b114b02b1ad77c02c87b9ae051e3a09c903462a21'}
-  - {seq: 23, role: markers, filename: assets/KR6l0035_023.markers.yaml, hash: 'sha256:59b903680fb5519787a068f2292bc0d128341cbe39b735151be397f233a125a6'}
-  - {seq: 24, role: markers, filename: assets/KR6l0035_024.markers.yaml, hash: 'sha256:bdfefd638990e3b65857351f23bf369cd4a0132c3a3315c43d55bc07bb0a3e4b'}
-  - {seq: 25, role: markers, filename: assets/KR6l0035_025.markers.yaml, hash: 'sha256:0917a0ff89b2c0ead6bae5f9eab8c3ae18860b1fa9f84623c44fe9316b873a60'}
-  - {seq: 26, role: markers, filename: assets/KR6l0035_026.markers.yaml, hash: 'sha256:156f4703903da203a4ce7f4877ae9e351712cc83b8a7dada5e2c009296b76714'}
-  - {seq: 27, role: markers, filename: assets/KR6l0035_027.markers.yaml, hash: 'sha256:ed0b4d37400a8a73947624b2a62e5d0cfee99da16e22dd4280b6c472693edcaf'}
-  - {seq: 28, role: markers, filename: assets/KR6l0035_028.markers.yaml, hash: 'sha256:001af8617535f3daf0e2ee7613b63a485900988cb7de05e23243717f27e52e83'}
-  - {seq: 29, role: markers, filename: assets/KR6l0035_029.markers.yaml, hash: 'sha256:0738978c22198ef46c7b3e294f33b492436e7c2adffb9f2b697f311036bb8bd1'}
-  - {seq: 30, role: markers, filename: assets/KR6l0035_030.markers.yaml, hash: 'sha256:4729fd68572c23f18c5c69524fd196dfb218523503447f57ab9926ed67471719'}
+  - {seq: 0, role: markers, filename: assets/KR6l0035_000.markers.yaml, hash: 'sha256:4bf23fa66c50db6527852a0e683573e06d8db516c1ee8c5cc7903dc54deee72c'}
+  - {seq: 2, role: markers, filename: assets/KR6l0035_002.markers.yaml, hash: 'sha256:b551893d0907edd7e7e8e36f216d8148606ca6731a5b54c11d5927db6e91e4c1'}
+  - {seq: 3, role: markers, filename: assets/KR6l0035_003.markers.yaml, hash: 'sha256:c24beb4e463e257c2cc870ac70d6b89e69a7d0483c3d20ab6f5159ff9889a9e8'}
+  - {seq: 4, role: markers, filename: assets/KR6l0035_004.markers.yaml, hash: 'sha256:cf1ce47d728e9b069cafd2b722d6c200f895065307754a926e82736d794738c3'}
+  - {seq: 5, role: markers, filename: assets/KR6l0035_005.markers.yaml, hash: 'sha256:6347c50d7aaafc2285834a70e82e70b54b23104d84a20641ccd1a8e43f11ba8f'}
+  - {seq: 6, role: markers, filename: assets/KR6l0035_006.markers.yaml, hash: 'sha256:c57ce72e418de1049e1dfce255cc8ed041bd221ddd89115e0888b36760565e45'}
+  - {seq: 7, role: markers, filename: assets/KR6l0035_007.markers.yaml, hash: 'sha256:a01250328b7f242e21b9ed2bd20c615633a942f85e4c5a924f938b4661ad0932'}
+  - {seq: 8, role: markers, filename: assets/KR6l0035_008.markers.yaml, hash: 'sha256:1cf272c6fbfc5a4e71894d30f86d62b0908c7e4bbdc26748fe5f6d954aaa8c8d'}
+  - {seq: 9, role: markers, filename: assets/KR6l0035_009.markers.yaml, hash: 'sha256:c87d6df39e87ed71bcb7454d2a32e0e57e952f341d1cf3b9138ba403881b5857'}
+  - {seq: 10, role: markers, filename: assets/KR6l0035_010.markers.yaml, hash: 'sha256:81926fa6e72c083cb31d72fbc90e24cdb930ca0f9fcb70bc5ba16a15547777cd'}
+  - {seq: 11, role: markers, filename: assets/KR6l0035_011.markers.yaml, hash: 'sha256:6a27fb9b341904b807b4d4ff9fe93da96118bd095e3a4b7123511a0705378174'}
+  - {seq: 12, role: markers, filename: assets/KR6l0035_012.markers.yaml, hash: 'sha256:66c8b36b43422f87b1abf9c1c8ca7def82627ddb28146e16f24ac4609560dce9'}
+  - {seq: 13, role: markers, filename: assets/KR6l0035_013.markers.yaml, hash: 'sha256:80fb162513f41ee1c46ffd9adf5f90b2d3c26f07679d674a51faa822dd1a93b2'}
+  - {seq: 14, role: markers, filename: assets/KR6l0035_014.markers.yaml, hash: 'sha256:1d816ab642ed319b52b73763c11617fbeb5cbc969de027dcedb30c629f942503'}
+  - {seq: 15, role: markers, filename: assets/KR6l0035_015.markers.yaml, hash: 'sha256:94859d4c8b45356063ae4edbc29a3ff56250d496adf641a4615e4121bce5db70'}
+  - {seq: 16, role: markers, filename: assets/KR6l0035_016.markers.yaml, hash: 'sha256:625e93cf71c1c89e224a2e929f1367751348de490287f1861c07f99c3ee14a82'}
+  - {seq: 17, role: markers, filename: assets/KR6l0035_017.markers.yaml, hash: 'sha256:50fb11b867226cac7efcd0535eb7df438a352286eee84dd202c60880e736d103'}
+  - {seq: 18, role: markers, filename: assets/KR6l0035_018.markers.yaml, hash: 'sha256:2b30a0d4a517f2cdcf591af8b21941201dacce3af326ed6b173ddb6bd9447f2f'}
+  - {seq: 19, role: markers, filename: assets/KR6l0035_019.markers.yaml, hash: 'sha256:bbee5070744de5b52671142f7f838f73f2628d237cb28c58c867ef8464c23ec3'}
+  - {seq: 20, role: markers, filename: assets/KR6l0035_020.markers.yaml, hash: 'sha256:0f7505eb164a3f9b355617e6f56b9ebe1cd6949391b436d02fca53a945f9c9ee'}
+  - {seq: 21, role: markers, filename: assets/KR6l0035_021.markers.yaml, hash: 'sha256:6353cfbcaa5c042e9ea629cb6986a5e54c7ad47fd88805aefe760c986b20c7aa'}
+  - {seq: 22, role: markers, filename: assets/KR6l0035_022.markers.yaml, hash: 'sha256:64f022fd3b73851411e7f556ddb101e04fe8d03b1c35f8a8909ab5308f29a557'}
+  - {seq: 23, role: markers, filename: assets/KR6l0035_023.markers.yaml, hash: 'sha256:ba0993167caf2a6e306f82c3ef7e41f3dc121ad451d8fac6a846ad03b8a441c3'}
+  - {seq: 24, role: markers, filename: assets/KR6l0035_024.markers.yaml, hash: 'sha256:f5c9826475bdd97a446576452e4c4427bb80bc62e1dc54f3a14cb0fe23b26232'}
+  - {seq: 25, role: markers, filename: assets/KR6l0035_025.markers.yaml, hash: 'sha256:79f3303c283bb98da8dec15ddf5e3da1281c5507e76b3bcef86ea08d4c0d361d'}
+  - {seq: 26, role: markers, filename: assets/KR6l0035_026.markers.yaml, hash: 'sha256:83e43fee51df8e77e374aa2580768fe26353340c473d8fc8a417229775670ce7'}
+  - {seq: 27, role: markers, filename: assets/KR6l0035_027.markers.yaml, hash: 'sha256:e50f6e3b4abf5c0c34e05a909305062e873ecd930db6bb4d39f9954b6e775f63'}
+  - {seq: 28, role: markers, filename: assets/KR6l0035_028.markers.yaml, hash: 'sha256:9aa867dd64f4117ea88e7f95e3eb3c14f061ef762d67dd3fd7cdafdb2cb7d50b'}
+  - {seq: 29, role: markers, filename: assets/KR6l0035_029.markers.yaml, hash: 'sha256:06aa2e183008f77c36bab261fc9bd0675526f3b5c600e2c4757fe2828e83241d'}
+  - {seq: 30, role: markers, filename: assets/KR6l0035_030.markers.yaml, hash: 'sha256:7ff8bfcd0b79471cdc3eb92f2df50b24837bba5cbc401eee44b2924542bfc334'}
+  - {seq: 31, role: markers, filename: assets/KR6l0035_031.markers.yaml, hash: 'sha256:fdc86d84527e66d4ccbc2dbf316bd846f3409c46517e10e853addfa377fefdc5'}
+  - {seq: 32, role: markers, filename: assets/KR6l0035_032.markers.yaml, hash: 'sha256:fecbdcb726386897b144427e5da2dafd69cae249ab3d55fa26aa703c04e8b830'}
 table_of_contents:
-- ref:
-    seq: 2
-    marker_id: KR6l0035_T_001a-juan-start
-    span:
-    - body
-    - 0
-    - 31866
+- ref: {seq: 2, marker_id: KR6l0035_T_001a-juan-start, span: [body, 0, 31866]}
   label: 俱舍論疏卷第一
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6l0035_T_001a-mulu-1
-    span:
-    - body
-    - 9019
-    - 9019
+- ref: {seq: 2, marker_id: KR6l0035_T_001a-mulu-1, span: [body, 9019, 9019]}
   label: 1 分別界品
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6l0035_T_001a-mulu-2
-    span:
-    - body
-    - 9019
-    - 9019
+- ref: {seq: 2, marker_id: KR6l0035_T_001a-mulu-2, span: [body, 9019, 9019]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6l0035_T_001b-juan-start
-    span:
-    - body
-    - 0
-    - 25224
+  level: 2
+- ref: {seq: 3, marker_id: KR6l0035_T_001b-juan-start, span: [body, 0, 25224]}
   label: 俱舍論疏卷第一餘之
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6l0035_T_002-juan-start
-    span:
-    - body
-    - 0
-    - 22987
+- ref: {seq: 4, marker_id: KR6l0035_T_002-juan-start, span: [body, 0, 22987]}
   label: 俱舍論疏卷第二
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6l0035_T_003-juan-start
-    span:
-    - body
-    - 0
-    - 16742
+- ref: {seq: 5, marker_id: KR6l0035_T_003-juan-start, span: [body, 0, 16742]}
   label: 俱舍論疏卷第三
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6l0035_T_003-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 5, marker_id: KR6l0035_T_003-mulu-1, span: [body, 5, 5]}
   label: 2 分別根品
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6l0035_T_003-mulu-2
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 5, marker_id: KR6l0035_T_003-mulu-2, span: [body, 5, 5]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6l0035_T_004-juan-start
-    span:
-    - body
-    - 0
-    - 21887
+  level: 2
+- ref: {seq: 6, marker_id: KR6l0035_T_004-juan-start, span: [body, 0, 21887]}
   label: 俱舍論疏卷第四
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6l0035_T_005-juan-start
-    span:
-    - body
-    - 0
-    - 20009
+- ref: {seq: 7, marker_id: KR6l0035_T_005-juan-start, span: [body, 0, 20009]}
   label: 俱舍論疏卷第五
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6l0035_T_006-juan-start
-    span:
-    - body
-    - 0
-    - 24630
+- ref: {seq: 8, marker_id: KR6l0035_T_006-juan-start, span: [body, 0, 24630]}
   label: 俱舍論疏卷第六
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6l0035_T_007-juan-start
-    span:
-    - body
-    - 0
-    - 11834
+- ref: {seq: 9, marker_id: KR6l0035_T_007-juan-start, span: [body, 0, 11834]}
   label: 俱舍論疏卷第七
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6l0035_T_008-juan-start
-    span:
-    - body
-    - 0
-    - 13095
+- ref: {seq: 10, marker_id: KR6l0035_T_008-juan-start, span: [body, 0, 13095]}
   label: 俱舍論疏卷第八
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6l0035_T_008-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 10, marker_id: KR6l0035_T_008-mulu-1, span: [body, 5, 5]}
   label: 3 分別世品
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6l0035_T_008-mulu-2
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 10, marker_id: KR6l0035_T_008-mulu-2, span: [body, 5, 5]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6l0035_T_009-juan-start
-    span:
-    - body
-    - 0
-    - 15028
+  level: 2
+- ref: {seq: 11, marker_id: KR6l0035_T_009-juan-start, span: [body, 0, 15028]}
   label: 俱舍論疏卷第九
   type: juan
   level: 1
-- ref:
-    seq: 10
-    marker_id: KR6l0035_T_010-juan-start
-    span:
-    - body
-    - 0
-    - 12619
+- ref: {seq: 12, marker_id: KR6l0035_T_010-juan-start, span: [body, 0, 12619]}
   label: 俱舍論疏卷第十
   type: juan
   level: 1
-- ref:
-    seq: 11
-    marker_id: KR6l0035_T_011-juan-start
-    span:
-    - body
-    - 0
-    - 7026
+- ref: {seq: 13, marker_id: KR6l0035_T_011-juan-start, span: [body, 0, 7026]}
   label: 俱舍論疏卷第十一
   type: juan
   level: 1
-- ref:
-    seq: 12
-    marker_id: KR6l0035_T_012-juan-start
-    span:
-    - body
-    - 0
-    - 9261
+- ref: {seq: 14, marker_id: KR6l0035_T_012-juan-start, span: [body, 0, 9261]}
   label: 俱舍論疏卷第十二
   type: juan
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6l0035_T_013-juan-start
-    span:
-    - body
-    - 0
-    - 17784
+- ref: {seq: 15, marker_id: KR6l0035_T_013-juan-start, span: [body, 0, 17784]}
   label: 俱舍論疏卷第十三
   type: juan
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6l0035_T_013-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 15, marker_id: KR6l0035_T_013-mulu-1, span: [body, 5, 5]}
   label: 4 分別業品
   type: mulu
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6l0035_T_013-mulu-2
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 15, marker_id: KR6l0035_T_013-mulu-2, span: [body, 5, 5]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 14
-    marker_id: KR6l0035_T_014-juan-start
-    span:
-    - body
-    - 0
-    - 13937
+  level: 2
+- ref: {seq: 16, marker_id: KR6l0035_T_014-juan-start, span: [body, 0, 13937]}
   label: 俱舍論疏卷第十四
   type: juan
   level: 1
-- ref:
-    seq: 15
-    marker_id: KR6l0035_T_015-juan-start
-    span:
-    - body
-    - 0
-    - 14959
+- ref: {seq: 17, marker_id: KR6l0035_T_015-juan-start, span: [body, 0, 14959]}
   label: 俱舍論疏卷第十五
   type: juan
   level: 1
-- ref:
-    seq: 16
-    marker_id: KR6l0035_T_016-juan-start
-    span:
-    - body
-    - 0
-    - 11316
+- ref: {seq: 18, marker_id: KR6l0035_T_016-juan-start, span: [body, 0, 11316]}
   label: 俱舍論疏卷第十六
   type: juan
   level: 1
-- ref:
-    seq: 17
-    marker_id: KR6l0035_T_017-juan-start
-    span:
-    - body
-    - 0
-    - 9034
+- ref: {seq: 19, marker_id: KR6l0035_T_017-juan-start, span: [body, 0, 9034]}
   label: 俱舍論疏卷第十七
   type: juan
   level: 1
-- ref:
-    seq: 18
-    marker_id: KR6l0035_T_018-juan-start
-    span:
-    - body
-    - 0
-    - 11807
+- ref: {seq: 20, marker_id: KR6l0035_T_018-juan-start, span: [body, 0, 11807]}
   label: 俱舍論疏卷第十八
   type: juan
   level: 1
-- ref:
-    seq: 19
-    marker_id: KR6l0035_T_019-juan-start
-    span:
-    - body
-    - 0
-    - 18936
+- ref: {seq: 21, marker_id: KR6l0035_T_019-juan-start, span: [body, 0, 18936]}
   label: 俱舍論疏卷第十九
   type: juan
   level: 1
-- ref:
-    seq: 19
-    marker_id: KR6l0035_T_019-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 21, marker_id: KR6l0035_T_019-mulu-1, span: [body, 5, 5]}
   label: 5 分別隨眠品
   type: mulu
   level: 1
-- ref:
-    seq: 19
-    marker_id: KR6l0035_T_019-mulu-2
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 21, marker_id: KR6l0035_T_019-mulu-2, span: [body, 5, 5]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 20
-    marker_id: KR6l0035_T_020-juan-start
-    span:
-    - body
-    - 0
-    - 11686
+  level: 2
+- ref: {seq: 22, marker_id: KR6l0035_T_020-juan-start, span: [body, 0, 11686]}
   label: 俱舍論疏卷第二十
   type: juan
   level: 1
-- ref:
-    seq: 21
-    marker_id: KR6l0035_T_021-juan-start
-    span:
-    - body
-    - 0
-    - 18408
+- ref: {seq: 23, marker_id: KR6l0035_T_021-juan-start, span: [body, 0, 18408]}
   label: 俱舍論疏卷第二十一
   type: juan
   level: 1
-- ref:
-    seq: 22
-    marker_id: KR6l0035_T_022-juan-start
-    span:
-    - body
-    - 0
-    - 13263
+- ref: {seq: 24, marker_id: KR6l0035_T_022-juan-start, span: [body, 0, 13263]}
   label: 俱舍論疏卷第二十二
   type: juan
   level: 1
-- ref:
-    seq: 22
-    marker_id: KR6l0035_T_022-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 24, marker_id: KR6l0035_T_022-mulu-1, span: [body, 5, 5]}
   label: 6 分別賢聖品
   type: mulu
   level: 1
-- ref:
-    seq: 22
-    marker_id: KR6l0035_T_022-mulu-2
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 24, marker_id: KR6l0035_T_022-mulu-2, span: [body, 5, 5]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 23
-    marker_id: KR6l0035_T_023-juan-start
-    span:
-    - body
-    - 0
-    - 15828
+  level: 2
+- ref: {seq: 25, marker_id: KR6l0035_T_023-juan-start, span: [body, 0, 15828]}
   label: 俱舍論疏卷第二十三
   type: juan
   level: 1
-- ref:
-    seq: 24
-    marker_id: KR6l0035_T_024-juan-start
-    span:
-    - body
-    - 0
-    - 13398
+- ref: {seq: 26, marker_id: KR6l0035_T_024-juan-start, span: [body, 0, 13398]}
   label: 俱舍論疏卷第二十四
   type: juan
   level: 1
-- ref:
-    seq: 25
-    marker_id: KR6l0035_T_025-juan-start
-    span:
-    - body
-    - 0
-    - 13024
+- ref: {seq: 27, marker_id: KR6l0035_T_025-juan-start, span: [body, 0, 13024]}
   label: 俱舍論疏卷第二十五
   type: juan
   level: 1
-- ref:
-    seq: 26
-    marker_id: KR6l0035_T_026-juan-start
-    span:
-    - body
-    - 0
-    - 15596
+- ref: {seq: 28, marker_id: KR6l0035_T_026-juan-start, span: [body, 0, 15596]}
   label: 俱舍論疏卷第二十六
   type: juan
   level: 1
-- ref:
-    seq: 26
-    marker_id: KR6l0035_T_026-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 28, marker_id: KR6l0035_T_026-mulu-1, span: [body, 5, 5]}
   label: 7 分別智品
   type: mulu
   level: 1
-- ref:
-    seq: 26
-    marker_id: KR6l0035_T_026-mulu-2
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 28, marker_id: KR6l0035_T_026-mulu-2, span: [body, 5, 5]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 27
-    marker_id: KR6l0035_T_027-juan-start
-    span:
-    - body
-    - 0
-    - 14966
+  level: 2
+- ref: {seq: 29, marker_id: KR6l0035_T_027-juan-start, span: [body, 0, 14966]}
   label: 俱舍論疏卷第二十七
   type: juan
   level: 1
-- ref:
-    seq: 28
-    marker_id: KR6l0035_T_028-juan-start
-    span:
-    - body
-    - 0
-    - 14564
+- ref: {seq: 30, marker_id: KR6l0035_T_028-juan-start, span: [body, 0, 14564]}
   label: 俱舍論疏卷第二十八
   type: juan
   level: 1
-- ref:
-    seq: 28
-    marker_id: KR6l0035_T_028-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 30, marker_id: KR6l0035_T_028-mulu-1, span: [body, 5, 5]}
   label: 8 分別定品
   type: mulu
   level: 1
-- ref:
-    seq: 28
-    marker_id: KR6l0035_T_028-mulu-2
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 30, marker_id: KR6l0035_T_028-mulu-2, span: [body, 5, 5]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 29
-    marker_id: KR6l0035_T_029-juan-start
-    span:
-    - body
-    - 0
-    - 11277
+  level: 2
+- ref: {seq: 31, marker_id: KR6l0035_T_029-juan-start, span: [body, 0, 11277]}
   label: 俱舍論疏卷第二十九
   type: juan
   level: 1
-- ref:
-    seq: 29
-    marker_id: KR6l0035_T_029-mulu-1
-    span:
-    - body
-    - 6797
-    - 6797
+- ref: {seq: 31, marker_id: KR6l0035_T_029-mulu-1, span: [body, 6797, 6797]}
   label: 9 破執我品
   type: mulu
   level: 1
-- ref:
-    seq: 29
-    marker_id: KR6l0035_T_029-mulu-2
-    span:
-    - body
-    - 6797
-    - 6797
+- ref: {seq: 31, marker_id: KR6l0035_T_029-mulu-2, span: [body, 6797, 6797]}
   label: '1'
   type: mulu
-  level: 1
-- ref:
-    seq: 30
-    marker_id: KR6l0035_T_030-juan-start
-    span:
-    - body
-    - 0
-    - 7666
+  level: 2
+- ref: {seq: 32, marker_id: KR6l0035_T_030-juan-start, span: [body, 0, 7666]}
   label: 俱舍論疏卷第三十
   type: juan
   level: 1
-hash: sha256:1501220c5e7c5dc5d1d79e66f2622976c61155977893476bdd635a97fb8dee95
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:3f09f5607fd51143914e887842077aa555aad6682eef318a8cdbc3c030c13443
